@@ -341,7 +341,6 @@ const BLOCKS = [
   ] },
   { t: 'Landings', te: 'Landing pages', webs: [
     { src: 'landings/tuzona/index.html', t: 'tuzona' },
-    { src: 'landings/preply/index.html', t: 'Preply' },
     { src: 'landings/rhode/index.html', t: 'rhode' }
   ] },
   { t: 'Generaciones con IA', te: 'AI content', depth: true, items: [
@@ -363,9 +362,7 @@ const BLOCKS = [
     vd('mogu', 'video', 16 / 9, 'Mogu', 'Vídeo de Mogu: pídeselo a Mogu'),
     vd('avatar-lista', 'video', V, 'Avatar de fieltro', 'Avatar de fieltro en el sofá, con subtítulos'),
     vd('plastilina-eng', 'video', V, 'Plastilina', 'Vídeo de plastilina en inglés'),
-    vd('nn-ahorro', 'video', .8, 'Nationale-Nederlanden', 'Vídeo de Nationale-Nederlanden sobre ahorro'),
     vd('tuzona-motion', 'creas', V, 'tuzona', 'Anuncio en motion de tuzona'),
-    vd('hogar-esencial', 'video', .8, 'Hogar Esencial', 'Vídeo de Hogar Esencial: contratación online'),
     vd('avatar-inventado', 'video', V, 'Avatar de fieltro', 'Avatar de fieltro cruza un pasillo de láseres')
   ] },
   { t: 'Estrategia y copy', te: 'Strategy & copy', kind: 'copy' }
@@ -671,8 +668,8 @@ let rz; addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(() 
    FINAL · sala redonda con las portadas
    ========================================================= */
 const COVERS = ['olistic-vision-board', 'tuzona-foco', 'rare-marmol', 'elha-baloncesto', 'mogu', 'olistic-que-pasa', 'xcape-bate', 'dehesa-golf',
-  'rare-manos', 'tuzona-alien', 'nn-ahorro', 'olistic-tinte', 'sofa', 'travel-museo', 'rare-ojos', 'olistic-gracias', 'tuzona-huecos',
-  'elha-2', 'plastilina-eng', 'rare-contraluz', 'olistic-3', 'mogu-empleado', 'tuzona-cenital', 'hogar-esencial', 'rare-perfume',
+  'rare-manos', 'tuzona-alien', 'olistic-tinte', 'sofa', 'travel-museo', 'rare-ojos', 'olistic-gracias', 'tuzona-huecos',
+  'elha-2', 'plastilina-eng', 'rare-contraluz', 'olistic-3', 'mogu-empleado', 'tuzona-cenital', 'rare-perfume',
   'olistic-ayuda', 'ugc-storytime', 'mirror', 'tuzona-motion', 'rare-cama', 'olistic-4', 'avatar-lista', 'rare-reflejo'];
 const room = $('#sala'), roomScene = $('#roomScene'), roomWash = $('#roomWash'), roomEnd = $('#roomEnd');
 let roomR = 900;
