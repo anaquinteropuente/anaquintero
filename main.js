@@ -345,6 +345,7 @@ const BLOCKS = [
   ] },
   { t: 'Generaciones con IA', te: 'AI content', depth: true, items: [
     vd('xcape-bate', 'video', V, 'Xcape', 'Vídeo de Xcape: dos chicos y un bate'),
+    im('rhode-chocolate', 'ia', .8, 'rhode', 'rhode peptide lip tint dentro de una taza de chocolate caliente, tras un cristal helado'),
     im('rare-marmol', 'rare', 1, 'Rare', 'Perfume Rare sobre bandeja dorada y mármol rosa'),
     vd('mogu-empleado', 'video', V, 'Mogu', 'Vídeo de Mogu: el empleado del mes'),
     im('sofa', 'felt', .557, 'Fieltro', 'Escena de fieltro: sofá'),
