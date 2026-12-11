@@ -325,18 +325,28 @@ const vd = (name, dir, ar, cap, alt) => ({ k: 'vid', thumb: `assets/thumb/${name
 const V = 9 / 16;
 const BLOCKS = [
   { t: 'Diseño de ads', te: 'Ad design', items: [
+    im('dehesa-dibujo', 'creas', 0.8, 'La Dehesa Club de Golf', 'Anuncio de La Dehesa: un coche de golf mitad dibujo infantil, mitad foto. El club de golf hecho a medida para toda la familia'),
     im('olistic-vision-board', 'creas', 1, 'Olistic', 'Anuncio de Olistic: si has puesto tener pelazo en tu Vision Board'),
+    im('mahou-borroso', 'creas', 0.8, 'Mahou San Miguel', 'Anuncio de Mahou San Miguel Soluciones Financieras: si ves esto borroso, necesitas un seguro multirriesgos para tu bar'),
     im('tuzona-foco', 'creas', .8, 'tuzona', 'Anuncio de tuzona: un coche amarillo iluminado por un foco'),
+    im('olistic-dia-noche', 'creas', 0.8, 'Olistic', 'Anuncio de Olistic: menos caída capilar, más densidad. Tu rutina de 24 h'),
     im('elha-baloncesto', 'creas', .8, 'elha laser center', 'Anuncio de elha laser center: ¿juegas al baloncesto?'),
     im('olistic-que-pasa', 'creas', 1, 'Olistic', 'Anuncio de Olistic: ¿qué pasa si tomo Olistic?'),
-    im('dehesa-golf', 'creas', .8, 'La Dehesa Club de Golf', 'Anuncio de La Dehesa: el único sitio donde no escucharás «Mamá, vámonos ya»'),
+    im('mogu-valla', 'creas', 0.8, 'Mogu', 'Anuncio de Mogu: una valla publicitaria azul. This is what your travel agency needs'),
+    im('dehesa-gorra', 'creas', 0.8, 'La Dehesa Club de Golf', 'Anuncio de La Dehesa: una gorra roja de Club Junior. Deja de comerte el coco pensando en planes de familia'),
     im('olistic-tinte', 'creas', 1, 'Olistic', 'Anuncio de Olistic: ¿el tinte hizo que perdieras densidad?'),
-    im('tuzona-alien', 'creas', .8, 'tuzona', 'Anuncio de tuzona: aparca en Madrid sin dar vueltas'),
+    im('golfspain-navidad', 'creas', 0.8, 'Golfspain', 'Anuncio de Golfspain: una pelota de golf en una bola de nieve. ¿Aún no tienes regalo para Navidad?'),
     im('olistic-gracias', 'creas', 1, 'Olistic', 'Anuncio de Olistic: gracias a Olistic Women'),
-    im('elha-2', 'creas', .8, 'elha laser center', 'Anuncio de elha laser center: esto y que el vello no te moleste'),
+    im('dehesa-golf', 'creas', .8, 'La Dehesa Club de Golf', 'Anuncio de La Dehesa: el único sitio donde no escucharás «Mamá, vámonos ya»'),
+    im('tuzona-alien', 'creas', .8, 'tuzona', 'Anuncio de tuzona: aparca en Madrid sin dar vueltas'),
+    im('olistic-ahorras', 'creas', 0.81, 'Olistic', 'Anuncio de Olistic: con Olistic ahorras y cuidas tu pelo'),
+    im('mahou-verifactu', 'creas', 0.8, 'Mahou San Miguel', 'Anuncio de Mahou San Miguel Soluciones Financieras: una servilleta de bar. Cumple Verifactu con los mejores partners de hostelería'),
     im('olistic-3', 'creas', 1, 'Olistic', 'Anuncio de Olistic: además de mejorar tu pelo, aporta energía'),
+    im('elha-2', 'creas', .8, 'elha laser center', 'Anuncio de elha laser center: esto y que el vello no te moleste'),
+    im('olistic-pelo-seco', 'creas', 0.8, 'Olistic', 'Anuncio de Olistic: ¿pelo seco con el sol?'),
     im('tuzona-cenital', 'creas', .8, 'tuzona', 'Anuncio de tuzona: vista cenital de un aparcamiento'),
     im('olistic-ayuda', 'creas', 1, 'Olistic', 'Anuncio de Olistic: te ayuda a tener pelazo'),
+    im('dehesa-libreta', 'creas', 0.8, 'La Dehesa Club de Golf', 'Anuncio de La Dehesa: el logo dibujado por un niño en una libreta. El club de golf familiar al que tus hijos querrán ir cada finde'),
     im('olistic-4', 'creas', 1, 'Olistic', 'Anuncio de Olistic: ¿tu peluquera cortó demasiado?')
   ] },
   { t: 'Landings', te: 'Landing pages', webs: [
@@ -361,6 +371,7 @@ const BLOCKS = [
   ] },
   { t: 'Edición de vídeo', te: 'Video editing', items: [
     vd('mogu', 'video', 16 / 9, 'Mogu', 'Vídeo de Mogu: pídeselo a Mogu'),
+    vd('app-motion', 'video', V, 'Motion', 'Vídeo motion: un recorrido por las apps con las que trabajo, de la idea al diseño final'),
     vd('avatar-lista', 'video', V, 'Avatar de fieltro', 'Avatar de fieltro en el sofá, con subtítulos'),
     vd('plastilina-eng', 'video', V, 'Plastilina', 'Vídeo de plastilina en inglés'),
     vd('tuzona-motion', 'creas', V, 'tuzona', 'Anuncio en motion de tuzona'),
